@@ -1,0 +1,18 @@
+{
+  "name": "numexpr",
+  "version": "1.0.0",
+  "title": "مكتبة numexpr للغة APL",
+  "description": "تقييم التعابير العددية بسرعة. كلمات عربية للغة APL تلف حزمة numexpr.",
+  "entry": "numexpr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "numexpr"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "numexpr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-numexpr"
+}
